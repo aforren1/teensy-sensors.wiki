@@ -1,4 +1,4 @@
-The [Teensy](https://www.pjrc.com/teensy/) is a (to quote their linked site)
+The [Teensy](https://www.pjrc.com/teensy/) is a (to quote their linked site):
 > complete USB-based microcontroller development system
 
 that is a better, beefier, and smaller alternative to many Arduinos and their derivatives.
